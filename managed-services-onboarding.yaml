@@ -990,8 +990,6 @@ Resources:
                       - AWS::ECS::TaskDefinition
           ConfigDeliveryChannel:
             Type: AWS::Config::DeliveryChannel
-            DependsOn:
-              - ConfigRecorder
             Properties:
               Name: ProductXCloudOpsChannel
               S3BucketName:
